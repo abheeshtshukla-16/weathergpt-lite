@@ -1,0 +1,175 @@
+text,intent
+hi,greeting
+hello,greeting
+hey there,greeting
+good morning,greeting
+good evening,greeting
+hello weathergpt,greeting
+hi bot,greeting
+namaste,greeting
+hey,greeting
+hii how are you,greeting
+yo,greeting
+good afternoon,greeting
+hello there how are you doing,greeting
+thanks,greeting
+thank you so much,greeting
+bye,greeting
+goodbye see you,greeting
+what can you do,help
+help,help
+how do i use this,help
+what questions can i ask,help
+what are your features,help
+how does this work,help
+show me some examples,help
+what do you know about,help
+can you help me,help
+what kind of questions do you answer,help
+i need help using the bot,help
+who are you,help
+what is weathergpt,help
+list your capabilities,help
+what is the weather in pune,weather_now
+how is the weather in delhi right now,weather_now
+current weather in mumbai,weather_now
+weather now in chennai,weather_now
+what's it like outside in bangalore,weather_now
+how is the weather today in kolkata,weather_now
+is it sunny in jaipur now,weather_now
+is it cloudy in hyderabad right now,weather_now
+weather update for lucknow,weather_now
+tell me the current conditions in bhopal,weather_now
+how's the weather at the moment in goa,weather_now
+what are the weather conditions in shimla,weather_now
+weather in patna,weather_now
+is it foggy in amritsar right now,weather_now
+present weather in guwahati,weather_now
+what is happening with the weather in surat,weather_now
+live weather nagpur,weather_now
+what's the weather like in london,weather_now
+current conditions in indore,weather_now
+how does the sky look in ranchi now,weather_now
+weather report for kochi right now,weather_now
+forecast for pune,forecast
+what is the forecast for delhi this week,forecast
+weather forecast for mumbai tomorrow,forecast
+how will the weather be in chennai tomorrow,forecast
+what will the weather be like this weekend in bangalore,forecast
+forecast for the next 3 days in kolkata,forecast
+give me the 7 day forecast for jaipur,forecast
+weather outlook for hyderabad,forecast
+how will the weather be on friday in lucknow,forecast
+what's the forecast for the weekend in goa,forecast
+weather prediction for shimla next week,forecast
+what kind of weather should i expect in patna tomorrow,forecast
+weekly forecast for nagpur,forecast
+weather for the coming days in bhubaneswar,forecast
+tomorrow's weather in indore,forecast
+will tomorrow be a nice day in mysore,forecast
+upcoming weather in dehradun,forecast
+forecast for day after tomorrow in surat,forecast
+how will the weather be in manali on sunday,forecast
+next 5 days weather in kochi,forecast
+will it rain in pune today,rain
+will it rain tomorrow in mumbai,rain
+is rain expected in delhi this week,rain
+do i need an umbrella in chennai today,rain
+should i carry an umbrella tomorrow in bangalore,rain
+chances of rain in kolkata,rain
+is it going to rain in hyderabad,rain
+how much rain is expected in guwahati tomorrow,rain
+will there be rainfall in jaipur this weekend,rain
+is it raining in kochi right now,rain
+rain forecast for nagpur,rain
+any showers expected in goa,rain
+probability of rain in lucknow on saturday,rain
+will it pour in shillong today,rain
+is heavy rain expected in mumbai,rain
+precipitation forecast for patna,rain
+will my cricket match get rained out in indore tomorrow,rain
+will there be a thunderstorm in bhopal today,rain
+is a drizzle likely in shimla,rain
+will it be wet in chandigarh tomorrow,rain
+what is the temperature in pune,temperature
+how hot is it in delhi today,temperature
+how cold will it be in shimla tomorrow,temperature
+temperature in mumbai right now,temperature
+what is the maximum temperature in chennai tomorrow,temperature
+minimum temperature tonight in lucknow,temperature
+how hot will it get in nagpur this week,temperature
+is it cold in srinagar,temperature
+what will be the high and low in jaipur,temperature
+how warm is it in goa,temperature
+temperature forecast for kolkata on sunday,temperature
+will it be very hot in ahmedabad tomorrow,temperature
+how many degrees is it in bangalore,temperature
+is it freezing in manali,temperature
+what's the temp in hyderabad,temperature
+will it be chilly in dehradun tonight,temperature
+max and min temperature in patna,temperature
+how hot is it outside in jodhpur,temperature
+what does it feel like in chennai,temperature
+should i wear a jacket in delhi tomorrow,temperature
+how windy is it in mumbai,wind
+what is the wind speed in chennai,wind
+will it be windy in puri tomorrow,wind
+wind forecast for visakhapatnam,wind
+how strong are the winds in kolkata,wind
+is it too windy to fly a kite in ahmedabad,wind
+are there strong winds expected in goa this week,wind
+wind speed in delhi right now,wind
+gusts in bhubaneswar today,wind
+is it breezy in kochi,wind
+how fast is the wind in jaipur,wind
+will there be high winds in mangalore,wind
+wind conditions in surat for fishing,wind
+is it calm or windy in pune,wind
+what is the wind like tomorrow in chennai,wind
+what does an orange alert mean,knowledge
+what is a red alert,knowledge
+what is the difference between yellow and orange alert,knowledge
+what is a heatwave,knowledge
+how does imd define a heat wave,knowledge
+what should i do during a heatwave,knowledge
+how to stay safe in extreme heat,knowledge
+what are the symptoms of heat stroke,knowledge
+first aid for heat stroke,knowledge
+what is a cold wave,knowledge
+how to protect myself during a cold wave,knowledge
+what is a cyclone,knowledge
+what are the categories of cyclones,knowledge
+what is a severe cyclonic storm,knowledge
+how should i prepare for a cyclone,knowledge
+what to do during a cyclone,knowledge
+how are cyclones named,knowledge
+what to do in a flood,knowledge
+what is a flash flood,knowledge
+what is a cloudburst,knowledge
+how to stay safe from lightning,knowledge
+what is a thunderstorm,knowledge
+what is heavy rainfall according to imd,knowledge
+how much rain is very heavy rain,knowledge
+when does the monsoon arrive in kerala,knowledge
+what is the northeast monsoon,knowledge
+what is el nino,knowledge
+what does 60 percent chance of rain mean,knowledge
+what is relative humidity,knowledge
+what is feels like temperature,knowledge
+what is a nowcast,knowledge
+what is a medium range forecast,knowledge
+how do i read satellite images,knowledge
+what is insat 3d,knowledge
+what is a doppler weather radar,knowledge
+what should be in an emergency kit,knowledge
+what is the disaster helpline number,knowledge
+how to stay safe in a dust storm,knowledge
+what is dense fog,knowledge
+difference between weather and climate,knowledge
+what is mosdac,knowledge
+explain imd color codes,knowledge
+what precautions should fishermen take,knowledge
+is it safe to drive through flood water,knowledge
+what is a depression in weather,knowledge
+is a storm coming to chennai,rain
+will there be thunder and lightning in delhi tonight,rain

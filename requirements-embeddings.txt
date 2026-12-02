@@ -1,0 +1,3 @@
+# Optional: semantic search for the knowledge route (pulls in PyTorch, ~1 GB).
+# Enable with:  RETRIEVER=embedding uvicorn backend.main:app
+sentence-transformers>=2.6

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "alert_colors",
+    "title": "IMD colour-coded weather warnings",
+    "questions": ["what does an orange alert mean", "what is a red alert", "what is a yellow alert", "explain imd color codes", "difference between yellow orange and red alert", "what is a green alert"],
+    "text": "IMD uses four colour codes for weather warnings. GREEN: no warning, no action needed. YELLOW (Be Aware): weather may turn bad over the next few days; stay updated. ORANGE (Be Prepared): severe weather is expected that may disrupt travel, power and daily life; be ready to act. RED (Take Action): extremely severe weather with a threat to life and property; follow instructions from local authorities immediately.",
+    "source": "Based on IMD public guidance on impact-based warnings"
+  },
+  {
+    "id": "rainfall_categories",
+    "title": "How IMD classifies rainfall amounts",
+    "questions": ["what is heavy rainfall according to imd", "how much rain is very heavy rain", "what is extremely heavy rain", "rainfall categories in mm", "what is moderate rain"],
+    "text": "IMD classifies rainfall measured over 24 hours as: very light 0.1–2.4 mm, light 2.5–15.5 mm, moderate 15.6–64.4 mm, heavy 64.5–115.5 mm, very heavy 115.6–204.4 mm, and extremely heavy 204.5 mm or more.",
+    "source": "Based on IMD rainfall terminology"
+  },
+  {
+    "id": "heatwave_definition",
+    "title": "What is a heatwave",
+    "questions": ["what is a heatwave", "how does imd define a heat wave", "when is a heatwave declared", "what is a severe heatwave"],
+    "text": "A heatwave is a period of unusually high temperature. IMD considers heatwave conditions once the maximum temperature reaches at least 40°C in the plains, 37°C on the coast or 30°C in the hills. It is a heatwave when the temperature is 4.5–6.4°C above normal, and a severe heatwave when it is 6.5°C or more above normal. A maximum of 45°C or more is a heatwave, and 47°C or more is a severe heatwave, whatever the normal.",
+    "source": "Based on IMD heatwave criteria"
+  },
+  {
+    "id": "heatwave_safety",
+    "title": "Staying safe during a heatwave",
+    "questions": ["what should i do during a heatwave", "how to stay safe in extreme heat", "heatwave precautions", "tips for hot weather"],
+    "text": "Drink water often, even if you are not thirsty, and take ORS, lassi, lemon water or buttermilk. Avoid going out in the sun between 12 noon and 3 pm. Wear light, loose cotton clothes and cover your head with a cap, cloth or umbrella. Avoid strenuous work outdoors in the afternoon. Never leave children or pets in a parked vehicle. Look out for elderly people, outdoor workers and people who are ill.",
+    "source": "Based on NDMA heatwave guidance"
+  },
+  {
+    "id": "heatstroke",
+    "title": "Heat stroke: symptoms and first aid",
+    "questions": ["what are the symptoms of heat stroke", "first aid for heat stroke", "what is sunstroke", "signs of heat exhaustion"],
+    "text": "Signs of heat stroke include a very high body temperature, hot and dry skin, headache, confusion, rapid heartbeat, and fainting or loss of consciousness. First aid: move the person to a cool, shaded place, loosen their clothing, and cool them with wet cloths or water and a fan. Give water or ORS only if they are conscious. Get medical help immediately, because heat stroke can be fatal.",
+    "source": "Based on NDMA / health ministry heat guidance"
+  },
+  {
+    "id": "coldwave_definition",
+    "title": "What is a cold wave",
+    "questions": ["what is a cold wave", "how does imd define a cold wave", "what is a severe cold wave"],
+    "text": "IMD considers cold wave conditions once the minimum temperature is 10°C or less in the plains (0°C or less in the hills). It is a cold wave when the minimum is 4.5–6.4°C below normal, and a severe cold wave when it is 6.5°C or more below normal. In the plains, a minimum of 4°C or less is also treated as a cold wave, and 2°C or less as a severe cold wave.",
+    "source": "Based on IMD cold wave criteria"
+  },
+  {
+    "id": "coldwave_safety",
+    "title": "Staying safe during a cold wave",
+    "questions": ["how to protect myself during a cold wave", "cold wave precautions", "what to do in extreme cold", "what is frostbite"],
+    "text": "Wear several layers of loose, warm clothing and cover your head, hands and feet. Stay indoors as much as possible and keep dry. Eat hot food and drink warm fluids. Do not use a coal or wood heater (angithi) in a closed room, because it can cause deadly carbon monoxide poisoning. Watch for frostbite (numbness, white or pale skin on fingers, toes and ears) and hypothermia (shivering, slurred speech, drowsiness), and get medical help if they appear.",
+    "source": "Based on NDMA cold wave guidance"
+  },
+  {
+    "id": "cyclone_categories",
+    "title": "Cyclone categories used by IMD",
+    "questions": ["what are the categories of cyclones", "what is a severe cyclonic storm", "what is a depression in weather", "what is a super cyclone", "what is a cyclone", "difference between depression and cyclone"],
+    "text": "A cyclone is a large low-pressure system with strong winds spiralling around a centre. IMD grades North Indian Ocean systems by their maximum sustained wind speed: Depression 31–49 km/h, Deep Depression 50–61 km/h, Cyclonic Storm 62–88 km/h, Severe Cyclonic Storm 89–117 km/h, Very Severe Cyclonic Storm 118–166 km/h, Extremely Severe Cyclonic Storm 167–221 km/h, and Super Cyclonic Storm 222 km/h or more.",
+    "source": "Based on IMD cyclone classification"
+  },
+  {
+    "id": "cyclone_prepare",
+    "title": "Preparing for a cyclone",
+    "questions": ["how should i prepare for a cyclone", "cyclone preparedness", "what precautions should fishermen take", "before a cyclone what to do"],
+    "text": "Before a cyclone, follow official warnings on radio, TV and SMS. Keep an emergency kit ready, charge your phones, and store drinking water and dry food. Tie down or bring inside loose objects that strong winds could throw around. Find out where your nearest cyclone shelter is and how to get there. Fishermen should not go to sea once a warning is issued, and boats should be moved to a safe place.",
+    "source": "Based on NDMA cyclone guidance"
+  },
+  {
+    "id": "cyclone_during",
+    "title": "During and after a cyclone",
+    "questions": ["what to do during a cyclone", "safety during cyclone", "what to do after a cyclone", "what is the eye of the cyclone"],
+    "text": "During a cyclone, stay indoors, switch off the electricity and gas, and keep away from windows. If your house is unsafe, move to a shelter early. If the wind suddenly calms, do not go out: it may be the eye of the storm, and strong winds can return from the opposite direction. After the cyclone, stay away from fallen power lines and damaged buildings, drink only boiled or chlorinated water, and wait for the official all-clear.",
+    "source": "Based on NDMA cyclone guidance"
+  },
+  {
+    "id": "cyclone_naming",
+    "title": "How cyclones are named",
+    "questions": ["how are cyclones named", "who names cyclones", "why do cyclones have names"],
+    "text": "Cyclones in the North Indian Ocean are named by IMD, which is the Regional Specialised Meteorological Centre in New Delhi. Names come in turn from a list contributed by the member countries of the WMO/ESCAP Panel on Tropical Cyclones. Names make warnings easier to communicate and remember, and help avoid confusion when two storms are active at the same time.",
+    "source": "Based on IMD / WMO information"
+  },
+  {
+    "id": "flood_safety",
+    "title": "Staying safe in a flood",
+    "questions": ["what to do in a flood", "flood safety tips", "is it safe to drive through flood water", "can i walk through flood water"],
+    "text": "Move to higher ground as soon as a flood warning is issued. Do not walk, swim or drive through flood water: even shallow moving water can knock a person over or sweep away a car, and it may hide open drains or live wires. Switch off the electricity at the main switch. Drink only boiled or chlorinated water, and avoid food that has touched flood water. Keep important documents in waterproof bags.",
+    "source": "Based on NDMA flood guidance"
+  },
+  {
+    "id": "flash_flood",
+    "title": "What is a flash flood",
+    "questions": ["what is a flash flood", "why do flash floods happen", "flash flood in hills"],
+    "text": "A flash flood is a sudden, fast flood, usually within about six hours of very heavy rain, a cloudburst or a dam or glacial lake breaching. Flash floods are common in hilly areas and narrow valleys, where water collects quickly. Because they give very little warning, move away from riverbanks and low-lying areas as soon as heavy rain is forecast.",
+    "source": "General meteorological guidance"
+  },
+  {
+    "id": "cloudburst",
+    "title": "What is a cloudburst",
+    "questions": ["what is a cloudburst", "how much rain is a cloudburst", "why do cloudbursts happen in mountains"],
+    "text": "IMD defines a cloudburst as 10 cm (100 mm) or more of rain within one hour over a small area. Cloudbursts happen most often in hilly areas such as the Himalayas, where moist air is pushed rapidly upwards. They often trigger flash floods and landslides.",
+    "source": "Based on IMD definition"
+  },
+  {
+    "id": "lightning_safety",
+    "title": "Lightning safety",
+    "questions": ["how to stay safe from lightning", "what to do during lightning", "is it safe under a tree in a thunderstorm", "lightning app"],
+    "text": "When thunder roars, go indoors. Avoid open fields, hilltops, water bodies and tall isolated trees. Do not shelter under a tree. Stay away from metal fences, electric poles and wires. If you are caught outdoors, crouch low with your feet together and your head down, but do not lie flat. Indoors, avoid using wired phones and plumbing. The Damini app from the Ministry of Earth Sciences gives lightning alerts for your location.",
+    "source": "Based on NDMA lightning guidance"
+  },
+  {
+    "id": "thunderstorm",
+    "title": "What is a thunderstorm",
+    "questions": ["what is a thunderstorm", "why do thunderstorms happen", "what causes thunder"],
+    "text": "A thunderstorm is a storm with lightning and thunder, produced by tall cumulonimbus clouds. They form when warm, moist air rises quickly. Thunderstorms can bring heavy rain, strong gusty winds (squalls), hail and lightning. In India they are common in the pre-monsoon season (March–May) and during the monsoon.",
+    "source": "General meteorological guidance"
+  },
+  {
+    "id": "monsoon_onset",
+    "title": "Southwest monsoon timing",
+    "questions": ["when does the monsoon arrive in kerala", "when does monsoon start in india", "when does the monsoon withdraw", "what is the southwest monsoon"],
+    "text": "The southwest monsoon normally reaches Kerala around 1 June. It usually covers the whole country by about 8 July, and starts withdrawing from northwest India around mid-September. It brings most of India's annual rainfall between June and September.",
+    "source": "Based on IMD normal monsoon dates"
+  },
+  {
+    "id": "northeast_monsoon",
+    "title": "Northeast monsoon",
+    "questions": ["what is the northeast monsoon", "winter monsoon tamil nadu", "retreating monsoon"],
+    "text": "The northeast monsoon (October–December) brings most of the year's rain to Tamil Nadu, Puducherry, coastal Andhra Pradesh and parts of Kerala and south interior Karnataka. Cyclones from the Bay of Bengal are also common in this season.",
+    "source": "General meteorological guidance"
+  },
+  {
+    "id": "el_nino",
+    "title": "El Niño and La Niña",
+    "questions": ["what is el nino", "what is la nina", "how does el nino affect the monsoon"],
+    "text": "El Niño is an unusual warming of the sea surface in the central and eastern Pacific Ocean. La Niña is the opposite cooling. El Niño years are often linked with a weaker Indian monsoon, and La Niña years with normal or above-normal rainfall, but the link is not guaranteed: other factors such as the Indian Ocean Dipole also matter.",
+    "source": "General climate science"
+  },
+  {
+    "id": "rain_probability",
+    "title": "What 'chance of rain' means",
+    "questions": ["what does 60 percent chance of rain mean", "what is probability of precipitation", "chance of rain meaning"],
+    "text": "A 60% chance of rain means that, in similar weather situations, rain fell at that location on about 6 out of 10 occasions. It does not mean it will rain for 60% of the day or over 60% of the area. The higher the percentage, the more sensible it is to carry an umbrella.",
+    "source": "General forecasting guidance"
+  },
+  {
+    "id": "humidity",
+    "title": "Relative humidity",
+    "questions": ["what is relative humidity", "what does humidity mean", "why does humid weather feel hotter"],
+    "text": "Relative humidity is how much water vapour the air holds, compared with the most it could hold at that temperature, as a percentage. High humidity makes hot weather feel worse, because sweat evaporates slowly and the body cannot cool itself well.",
+    "source": "General meteorological guidance"
+  },
+  {
+    "id": "feels_like",
+    "title": "Feels-like (apparent) temperature",
+    "questions": ["what is feels like temperature", "what is apparent temperature", "what is heat index", "what is wind chill"],
+    "text": "The feels-like or apparent temperature estimates how hot or cold it feels to the human body, combining the air temperature with humidity and wind. In humid heat it is higher than the actual temperature (heat index). In cold, windy weather it is lower (wind chill).",
+    "source": "General meteorological guidance"
+  },
+  {
+    "id": "forecast_ranges",
+    "title": "Types of forecasts by time range",
+    "questions": ["what is a nowcast", "what is a medium range forecast", "what is short range forecast", "what is extended range forecast", "types of weather forecast"],
+    "text": "A nowcast covers the next 0–3 hours and is used for thunderstorms and lightning. A short-range forecast covers 1–3 days, a medium-range forecast 3–10 days, and an extended-range forecast up to about 4 weeks. Long-range or seasonal forecasts give the expected rainfall or temperature for a whole season, such as the monsoon. Forecasts become less certain the further ahead they look.",
+    "source": "Based on IMD forecast categories"
+  },
+  {
+    "id": "satellite_images",
+    "title": "Reading weather satellite images",
+    "questions": ["how do i read satellite images", "what is insat 3d", "what is mosdac", "what does infrared satellite image show", "satellite products for weather"],
+    "text": "India's INSAT-3D and INSAT-3DR satellites send images of clouds over the region every 15–30 minutes. Visible images show clouds as sunlight reflects off them (daytime only). Infrared images show cloud-top temperature: brighter or colder tops mean taller clouds, which are more likely to bring heavy rain. Water vapour images show moisture in the upper air. You can view these products on the IMD website and on ISRO's MOSDAC portal.",
+    "source": "Based on IMD / ISRO MOSDAC product descriptions"
+  },
+  {
+    "id": "doppler_radar",
+    "title": "Doppler weather radar",
+    "questions": ["what is a doppler weather radar", "how does weather radar work", "what does radar image show"],
+    "text": "A Doppler Weather Radar (DWR) sends out radio pulses and measures the echoes from rain drops. This shows where it is raining, how heavily, and how the wind is moving inside storms. Radar covers a few hundred kilometres around each station and is the main tool for nowcasting thunderstorms and tracking cyclones close to the coast.",
+    "source": "General meteorological guidance"
+  },
+  {
+    "id": "emergency_kit",
+    "title": "Emergency kit checklist",
+    "questions": ["what should be in an emergency kit", "disaster kit list", "what to pack for evacuation"],
+    "text": "An emergency kit should hold drinking water, dry food (biscuits, chana, dry fruits), a torch with spare batteries, a power bank, a first-aid kit and essential medicines, copies of important documents in a waterproof bag, some cash, a whistle, candles and matches, and basic clothing. Keep it where everyone in the family can reach it.",
+    "source": "Based on NDMA preparedness guidance"
+  },
+  {
+    "id": "helplines",
+    "title": "Disaster helpline numbers (India)",
+    "questions": ["what is the disaster helpline number", "emergency number india", "whom to call in a disaster"],
+    "text": "In India, dial 112 for the national emergency response service. The NDMA disaster helpline is 1078, and state or district emergency operation centres can usually be reached on 1070 or 1077. Always follow instructions from local authorities during a disaster.",
+    "source": "Based on NDMA / government helpline information"
+  },
+  {
+    "id": "dust_storm",
+    "title": "Dust storm safety",
+    "questions": ["how to stay safe in a dust storm", "what is a dust storm", "andhi safety"],
+    "text": "Dust storms (aandhi) are strong winds that lift sand and dust, cut visibility and can bring down trees and power lines. They are common in northwest India before the monsoon. Stay indoors and close doors and windows. If you are driving, pull over, switch on your lights and wait. Cover your nose and mouth with a wet cloth, and keep away from trees, hoardings and weak walls.",
+    "source": "Based on NDMA guidance"
+  },
+  {
+    "id": "fog",
+    "title": "Dense fog",
+    "questions": ["what is dense fog", "fog visibility categories", "driving in fog safety"],
+    "text": "IMD calls fog moderate when visibility is 200–500 m, dense at 50–199 m, and very dense below 50 m. Dense fog is common in the north Indian plains in December and January, and disrupts flights, trains and road traffic. When driving in fog, slow down, use low-beam headlights or fog lamps (not high beam), and keep a large gap from the vehicle ahead.",
+    "source": "Based on IMD fog categories"
+  },
+  {
+    "id": "weather_vs_climate",
+    "title": "Weather vs climate",
+    "questions": ["difference between weather and climate", "what is climate", "what is weather"],
+    "text": "Weather is the state of the atmosphere at a particular time and place: today's rain, temperature or wind. Climate is the average pattern of weather over a long period, usually 30 years or more. In short, weather is what you get on a given day, and climate is what you expect.",
+    "source": "General climate science"
+  }
+]

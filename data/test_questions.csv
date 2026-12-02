@@ -1,0 +1,53 @@
+question,intent,expected_doc
+hello!,greeting,
+good morning bot,greeting,
+what sort of things can you tell me,help,
+how do I use you,help,
+how's the weather in Ahmedabad,weather_now,
+is it sunny right now in Kolkata,weather_now,
+what are conditions like in Delhi at the moment,weather_now,
+current weather Varanasi,weather_now,
+weather forecast for Chennai on Saturday,forecast,
+what will the weather be like in Pune next week,forecast,
+forecast for the next 4 days in Hyderabad,forecast,
+how will the weather be in Mysore tomorrow,forecast,
+is rain likely in Bengaluru tomorrow,rain,
+should I take an umbrella to work in Mumbai,rain,
+will it rain this weekend in Goa,rain,
+any chance of showers in Kochi today,rain,
+is a thunderstorm coming to Patna,rain,
+how hot will Delhi be tomorrow,temperature,
+what's the minimum temperature in Shimla tonight,temperature,
+is it cold in Leh right now,temperature,
+how warm will it be in Chennai on Friday,temperature,
+what's the max temp in Nagpur,temperature,
+how windy will it be in Puri tomorrow,wind,
+wind speed in Visakhapatnam,wind,
+are strong winds expected in Mumbai,wind,
+what does a red alert mean,knowledge,alert_colors
+what is the meaning of orange alert from IMD,knowledge,alert_colors
+when is a heat wave declared,knowledge,heatwave_definition
+tips to stay safe in a heatwave,knowledge,heatwave_safety
+what are the signs of heat stroke,knowledge,heatstroke
+what is a severe cold wave,knowledge,coldwave_definition
+what is a very severe cyclonic storm,knowledge,cyclone_categories
+how do I get ready for a cyclone,knowledge,cyclone_prepare
+what should I do if a cyclone hits,knowledge,cyclone_during
+who gives names to cyclones,knowledge,cyclone_naming
+what should we do when there is flooding,knowledge,flood_safety
+why do flash floods happen,knowledge,flash_flood
+what exactly is a cloudburst,knowledge,cloudburst
+how can I protect myself from lightning,knowledge,lightning_safety
+how much rainfall counts as very heavy,knowledge,rainfall_categories
+when does the monsoon reach kerala,knowledge,monsoon_onset
+does el nino affect indian monsoon,knowledge,el_nino
+what does 40% chance of rain mean,knowledge,rain_probability
+what is apparent temperature,knowledge,feels_like
+what is a nowcast,knowledge,forecast_ranges
+how to understand infrared satellite pictures,knowledge,satellite_images
+what goes in a disaster emergency kit,knowledge,emergency_kit
+which number should I call during a disaster,knowledge,helplines
+how to be safe during a dust storm,knowledge,dust_storm
+what visibility is dense fog,knowledge,fog
+how is climate different from weather,knowledge,weather_vs_climate
+how does a doppler radar work,knowledge,doppler_radar

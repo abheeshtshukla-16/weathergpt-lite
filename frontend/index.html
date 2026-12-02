@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeatherGPT Lite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">🌦️</span>
+        <div>
+          <h1>WeatherGPT Lite</h1>
+          <p>Live weather &amp; plain-language weather safety answers</p>
+        </div>
+      </div>
+      <label class="toggle" title="Show the NLP pipeline under each answer">
+        <input type="checkbox" id="showTrace" checked />
+        <span>Show pipeline</span>
+      </label>
+    </header>
+
+    <section id="chat" class="chat" aria-live="polite"></section>
+
+    <div id="chips" class="chips"></div>
+
+    <form id="form" class="composer" autocomplete="off">
+      <input id="input" type="text" placeholder="e.g. Will it rain in Pune tomorrow?" aria-label="Your question" />
+      <button type="submit" id="send">Ask</button>
+    </form>
+    <footer class="foot">Live data: Open-Meteo · Knowledge: curated from public IMD / NDMA guidance · Not an official warning service</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
